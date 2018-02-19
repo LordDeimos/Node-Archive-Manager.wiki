@@ -26,6 +26,7 @@ ArchiveManager.Create(['path/to/file/1','path/to/file/2',...],'path/to/archive',
 ```
 
 ### Append(array: newFiles, string archivePath, function: callback)
+*NOTE: In-Place edits are currently not supported by libarchive, so this will be very slow for large archives.*
 ```js
 ArchiveManager.Append(['path/to/file/1','path/to/file/2',...],'path/to/archive', function(error,outcome){
     //outcome: true if the appending was successful (usually true, if there was no errors)
