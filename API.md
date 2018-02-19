@@ -7,14 +7,7 @@ ArchiveManager.Content('path/to/archive',function(error,files){
         console.error(error);
         return;
     }
-    //Use of files array
-});
-```
-
-### GetInfo(string: internalPath, string: archivePath, function: callback)
-```js
-ArchiveManager.GetInfo('path/in/archive','path/to/archive', function(error,info){
-    //info: {string: name, number: size, boolean: directory}
+    //files: array of objects in format : {string: name, number: size, boolean: directory}
 });
 ```
 
