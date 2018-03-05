@@ -49,3 +49,10 @@ ArchiveManager.Read('path/in/archive','path/to/archive', function(error,data){
     //data: buffer containing the contents of the file
 });
 ```
+
+### Remove(array: fileNames, string: archivePath, function: callback)
+```js
+ArchiveManager.Remove(['name/of/file/1','name/of/file/2',...],'path/to/archive', function(error,outcome){
+    //outcome: true if the extraction was successful (usually true, if there was no errors)
+});
+```
